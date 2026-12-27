@@ -1,0 +1,21 @@
+frame_id,object_class,object_id,defect_type,root_cause,severity,annotatable,sensor_condition,action,notes
+frame_000142,give_way_sign,new_right_shoulder,missed_object,glare_saturation,major,true,low_sun_glare,add,Washed out; visible in previous frame
+frame_000289,traffic_cone,new_near_lead_wheel,missed_object,partial_occlusion,critical,true,clear,add,Cone missed behind lead vehicle wheel
+frame_000415,speed_sign,box_03,loose_box,none,minor,true,clear,redraw,About 18% sky padding on top edge
+frame_000603,lane_boundary,box_07,unannotatable,spray_reflection,major,false,wet_road_spray,exclude,Reflection resembles a lane boundary
+frame_000778,pedestrian,box_02,loose_box,partial_occlusion,major,true,clear,redraw,Box covers hidden part of body
+frame_000912,bike_lane_marking,box_11,wrong_class,none,critical,true,dusk,relabel,Tagged as crosswalk_marking
+frame_001004,cyclist,new_left_kerb,missed_object,none,critical,true,clear,add,Cyclist at kerb has no label
+frame_001057,car,box_05,loose_box,sensor_blur,minor,true,rain_droplets,redraw,Right edge extends into background
+frame_001121,stop_sign,box_01,wrong_class,none,critical,true,clear,relabel,Tagged as give_way
+frame_001188,pedestrian,box_09,unannotatable,glare_saturation,major,false,headlight_glare,exclude,Shape cannot be confirmed in adjacent frames
+frame_001240,truck,box_04,wrong_class,none,major,true,clear,relabel,Tagged as bus
+frame_001302,speed_sign,new_median,missed_object,sensor_blur,major,true,motion_blur,add,Visible in next frame
+frame_001366,traffic_cone,box_12,loose_box,none,minor,true,clear,redraw,Extra road surface below base
+frame_001419,cyclist,box_06,wrong_class,partial_occlusion,critical,true,dusk,relabel,Tagged as pedestrian
+frame_001475,car,new_far_lane,missed_object,none,major,true,clear,add,Parked car has no label
+frame_001533,traffic_light,box_08,loose_box,glare_saturation,minor,true,low_sun_glare,redraw,Box includes halo around light
+frame_001590,pedestrian,new_crossing,missed_object,partial_occlusion,critical,true,clear,add,Person partly hidden by pole
+frame_001648,lane_boundary,box_10,unannotatable,sensor_blur,minor,false,rain_droplets,exclude,Line extent cannot be confirmed
+frame_001705,give_way_sign,box_02,loose_box,partial_occlusion,minor,true,clear,redraw,Box includes foliage beside sign
+frame_001762,truck,box_01,loose_box,spray_reflection,major,true,wet_road_spray,redraw,Box includes spray behind truck

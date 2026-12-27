@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Perception QA Defect Log Row",
+  "type": "object",
+  "required": [
+    "frame_id",
+    "object_class",
+    "object_id",
+    "defect_type",
+    "root_cause",
+    "severity",
+    "annotatable",
+    "action",
+    "notes"
+  ],
+  "properties": {
+    "frame_id": {
+      "type": "string"
+    },
+    "object_class": {
+      "type": "string"
+    },
+    "object_id": {
+      "type": "string"
+    },
+    "defect_type": {
+      "enum": [
+        "missed_object",
+        "loose_box",
+        "wrong_class",
+        "unannotatable"
+      ]
+    },
+    "root_cause": {
+      "enum": [
+        "none",
+        "glare_saturation",
+        "partial_occlusion",
+        "sensor_blur",
+        "spray_reflection"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "major",
+        "minor"
+      ]
+    },
+    "annotatable": {
+      "type": "boolean"
+    },
+    "sensor_condition": {
+      "type": "string"
+    },
+    "action": {
+      "enum": [
+        "add",
+        "redraw",
+        "relabel",
+        "exclude"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
