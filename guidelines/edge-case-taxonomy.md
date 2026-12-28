@@ -27,5 +27,13 @@
 - `object_id`: the box ID, or `new_` plus a rough location for a missed object.
 - `action`: `add` for missed objects, `redraw` for loose boxes, `relabel` for wrong classes, `exclude` for unannotatable.
 
+## Box rules
+- Box traffic lights facing any direction if the head is clearly identifiable. Don't include poles.
+- Box each sign face separately. Don't include poles.
+- For vehicles behind poles, draw one box around the whole visible vehicle.
+- Vans count as `car`. Trucks are `truck`.
+- Umbrellas aren't part of a person box. Small carried items such as bags and canes can stay in.
+- Skip objects too small to identify when zoomed in.
+
 ## Annotatability
 `true` when class and approximate extent can be confirmed from this or adjacent frames without guessing. Otherwise `false`, with defect type `unannotatable`.
