@@ -12,13 +12,13 @@
   <div>
     <p class="brand">Perception QA Studio</p>
     <h1>Find label errors before you train on them.</h1>
-    <p class="lead">Fixed-scope audits of 500 to 2,000 frames for small robotics, telematics and road AI teams. You get a defect log and a plain summary of what to fix.</p>
+    <p class="lead">Fixed-scope audits from a 200-image pilot up to 2,000 frames for small robotics, telematics and road AI teams. You get a defect log and a plain summary of what to fix.</p>
     <a class="btn" href="#contact">Ask about a pilot</a>
   </div>
   <figure>
-  <img src="stopsign_icy.png" alt="Icy road signs: the stop sign and trees are labelled, and two street name signs are outlined in orange" style="max-width:100%;width:420px">
-  <figcaption>Practice audit. Teal: existing dataset labels. Orange: street signs I marked as missing. Photo: <a href="https://www.flickr.com/photos/hopemoore/3023175200">“Signs of the Season” by Hope Moore</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Open Images. Cropped, with boxes added.</figcaption>
-</figure>
+    <img src="stopsign_icy.png" alt="Icy road signs: the stop sign and trees are labelled, and two street name signs are outlined in orange" style="max-width:100%;width:420px">
+    <figcaption>Practice audit. Teal: existing dataset labels. Orange: street signs I marked as missing. Photo: <a href="https://www.flickr.com/photos/hopemoore/3023175200">“Signs of the Season” by Hope Moore</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Open Images. Cropped, with boxes added.</figcaption>
+  </figure>
 </header>
 <main class="wrap">
   <section>
@@ -34,16 +34,16 @@
     <p>A CSV or JSON defect log and a one-page summary of the main patterns. These rows are made-up examples.</p>
     <div class="scroll"><table>
       <thead><tr><th>Frame</th><th>Object</th><th>Defect</th><th>Cause</th><th>Severity</th><th>Action</th><th>Note</th></tr></thead>
-<tbody>
-<tr><td>000142</td><td>Give way sign</td><td>Missed object</td><td>Glare saturation</td><td>Major</td><td>Add</td><td>Washed out; visible in previous frame</td></tr>
-<tr><td>000289</td><td>Traffic cone</td><td>Missed object</td><td>Partial occlusion</td><td>Critical</td><td>Add</td><td>Cone missed behind lead vehicle wheel</td></tr>
-<tr><td>000415</td><td>Speed sign</td><td>Loose box</td><td>None</td><td>Minor</td><td>Redraw</td><td>About 18% sky padding on top edge</td></tr>
-<tr><td>000603</td><td>Lane boundary</td><td>Unannotatable</td><td>Spray reflection</td><td>Major</td><td>Exclude</td><td>Reflection resembles a lane boundary</td></tr>
-<tr><td>000778</td><td>Pedestrian</td><td>Loose box</td><td>Partial occlusion</td><td>Major</td><td>Redraw</td><td>Box covers hidden part of body</td></tr>
-<tr><td>000912</td><td>Bike lane marking</td><td>Wrong class</td><td>None</td><td>Critical</td><td>Relabel</td><td>Tagged as crosswalk_marking</td></tr>
-<tr><td>001004</td><td>Cyclist</td><td>Missed object</td><td>None</td><td>Critical</td><td>Add</td><td>Cyclist at kerb has no label</td></tr>
-<tr><td>001057</td><td>Car</td><td>Loose box</td><td>Sensor blur</td><td>Minor</td><td>Redraw</td><td>Right edge extends into background</td></tr>
-</tbody>
+      <tbody>
+        <tr><td>000142</td><td>Give way sign</td><td>Missed object</td><td>Glare saturation</td><td>Major</td><td>Add</td><td>Washed out; visible in previous frame</td></tr>
+        <tr><td>000289</td><td>Traffic cone</td><td>Missed object</td><td>Partial occlusion</td><td>Critical</td><td>Add</td><td>Cone missed behind lead vehicle wheel</td></tr>
+        <tr><td>000415</td><td>Speed sign</td><td>Loose box</td><td>None</td><td>Minor</td><td>Redraw</td><td>About 18% sky padding on top edge</td></tr>
+        <tr><td>000603</td><td>Lane boundary</td><td>Unannotatable</td><td>Spray reflection</td><td>Major</td><td>Exclude</td><td>Reflection resembles a lane boundary</td></tr>
+        <tr><td>000778</td><td>Pedestrian</td><td>Loose box</td><td>Partial occlusion</td><td>Major</td><td>Redraw</td><td>Box covers hidden part of body</td></tr>
+        <tr><td>000912</td><td>Bike lane marking</td><td>Wrong class</td><td>None</td><td>Critical</td><td>Relabel</td><td>Tagged as crosswalk_marking</td></tr>
+        <tr><td>001004</td><td>Cyclist</td><td>Missed object</td><td>None</td><td>Critical</td><td>Add</td><td>Cyclist at kerb has no label</td></tr>
+        <tr><td>001057</td><td>Car</td><td>Loose box</td><td>Sensor blur</td><td>Minor</td><td>Redraw</td><td>Right edge extends into background</td></tr>
+      </tbody>
     </table></div>
     <p><a href="samples/defect_log_sample.csv" download>Download the sample log</a></p>
     <p><a href="label_audit_summary.pdf">Read a practice audit summary</a></p>
@@ -51,9 +51,12 @@
   <section>
     <h2>How it works</h2>
     <ol>
-      <li><b>Scope.</b> We agree the frame count, classes, price, turnaround and confidentiality terms in writing.</li>
-      <li><b>Audit.</b> You give temporary access to CVAT, Encord or Label Studio. I work there and don’t ask you to send raw footage.</li>
-      <li><b>Handover.</b> You receive the log and summary, then remove my access.</li>
+      <li><b>Access.</b> We agree classes, price, turnaround and confidentiality in writing, then you give me the most limited access your CVAT or Label Studio setup allows. I don’t download or keep your images.</li>
+      <li><b>Inspect.</b> For a pilot, I check up to 200 images and log up to 300 defects. If there are more, we agree what to do before I continue.</li>
+      <li><b>Log.</b> <code>images.csv</code> records conditions such as weather, glare or blur. <code>defects.csv</code> records each problem, its likely cause and the next action.</li>
+      <li><b>Deliver.</b> You get both files and a short summary.</li>
+      <li><b>Close.</b> You remove my access.</li>
+      <li><b>Optional fixes.</b> Need boxes corrected? I can quote that separately, with editing access.</li>
     </ol>
   </section>
   <section>
@@ -65,13 +68,13 @@
     <p>I’m a Perth UX designer and frontend developer, currently studying surveying and spatial information.</p>
   </section>
   <section id="contact">
-  <h2>Ask about a pilot</h2>
-  <p>Tell me your labelling tool, rough frame count and what the data is for.</p>
-  <p>Send me a message first, and we can move to email from there.</p>
-  <a class="btn" href="https://www.linkedin.com/in/alexia-milojevic-58a11618b/" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a>
-  <p>Or email <a href="mailto:bymilostudio@gmail.com">bymilostudio@gmail.com</a></p>
-</section>
+    <h2>Ask about a pilot</h2>
+    <p>Tell me your labelling tool, rough frame count and what the data is for.</p>
+    <p>Send me a message first, and we can move to email from there.</p>
+    <a class="btn" href="https://www.linkedin.com/in/alexia-milojevic-58a11618b/" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a>
+    <p>Or email <a href="mailto:bymilostudio@gmail.com">bymilostudio@gmail.com</a></p>
+  </section>
 </main>
-<footer class="wrap">Perth, Western Australia. All samples shown are made up.</footer>
+<footer class="wrap">Perth, Western Australia. Sample log rows are made up.</footer>
 </body>
 </html>
