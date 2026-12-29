@@ -1,17 +1,17 @@
-:root{--bg:#f3f6f7;--ink:#17242c;--soft:#51636d;--line:#cbd6db;--go:#08674a}
-@media (prefers-color-scheme:dark){:root{--bg:#121b21;--ink:#e8eff2;--soft:#a5b5bd;--line:#31424c;--go:#5ee0b0;color-scheme:dark}}
+
+:root{--bg:#fff;--ink:#1c2326;--soft:#5a656a;--link:#0b5c8c;--mark:#ff8c00}
+@media (prefers-color-scheme:dark){:root{--bg:#171b1d;--ink:#e9ecec;--soft:#a3adb1;--link:#7cc3ee;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
-.wrap{max-width:1040px;margin:auto;padding:0 20px}
-.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
-h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin:.3em 0}
-.brand{font-weight:700;color:var(--go)}
-figure{margin:0}svg{width:100%;height:auto;display:block}figcaption,footer{font-size:.85rem;color:var(--soft)}
-section{border-top:1px solid var(--line);padding:32px 0}
-p,li{max-width:68ch}
-a{color:var(--go)}
-a.btn{display:inline-block;background:var(--go);color:var(--bg);padding:11px 20px;text-decoration:none;font-weight:600;overflow-wrap:anywhere}
-.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:620px}
-th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}
-footer{padding-top:20px;padding-bottom:40px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Overpass,Arial,sans-serif}
+header,main,footer{max-width:680px;margin:auto;padding:0 22px}
+header{display:flex;justify-content:space-between;gap:16px;padding-top:22px}
+.name{margin:0;font-weight:800}
+h1{font-size:clamp(2.1rem,7vw,3.2rem);line-height:1.08;font-weight:800;margin:64px 0 18px}
+h2{font-size:1.4rem;line-height:1.25;margin:52px 0 8px}
+.intro{font-size:1.15rem}
+a{color:var(--link);text-underline-offset:3px;overflow-wrap:anywhere}
+figure{margin:40px 0}
+img{display:block;width:100%;height:auto}
+figcaption{font-size:.85rem;color:var(--soft);border-left:4px solid var(--mark);padding-left:12px;margin-top:12px}
+footer{font-size:.85rem;color:var(--soft);padding-top:48px;padding-bottom:32px}
+ 

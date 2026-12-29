@@ -3,78 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Perception QA Studio | Label audits for road and robotics datasets</title>
-<meta name="description" content="Fixed-scope label audits for small robotics, telematics and road AI teams.">
+<title>Perception QA Studio: image label checks, Perth</title>
+<meta name="description" content="I check the labels on road and robotics images and tell you what to fix.">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="wrap hero">
-  <div>
-    <p class="brand">Perception QA Studio</p>
-    <h1>Find label errors before you train on them.</h1>
-    <p class="lead">Fixed-scope audits from a 200-image pilot up to 2,000 frames for small robotics, telematics and road AI teams. You get a defect log and a plain summary of what to fix.</p>
-    <a class="btn" href="#contact">Ask about a pilot</a>
-  </div>
-  <figure>
-    <img src="stopsign_icy.png" alt="Icy road signs: the stop sign and trees are labelled, and two street name signs are outlined in orange" style="max-width:100%;width:420px">
-    <figcaption>Practice audit. Teal: existing dataset labels. Orange: street signs I marked as missing. Photo: <a href="https://www.flickr.com/photos/hopemoore/3023175200">“Signs of the Season” by Hope Moore</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Open Images. Cropped, with boxes added.</figcaption>
-  </figure>
+<header>
+  <p class="name">Perception QA Studio</p>
+  <a href="#contact">Get in touch</a>
 </header>
-<main class="wrap">
-  <section>
-    <h2>Three ways to work together</h2>
-    <div class="services">
-      <article><h3>Label audit</h3><p>Check a labelled batch or vendor delivery for missed objects, loose boxes and wrong classes.</p></article>
-      <article><h3>Failure triage</h3><p>Sort problem clips by likely cause: glare, occlusion, blur, or spray and reflections.</p></article>
-      <article><h3>Annotation guide</h3><p>A 2 to 3 page guide with edge-case rules, so different labellers make the same call.</p></article>
-    </div>
-  </section>
-  <section>
-    <h2>What you receive</h2>
-    <p>A CSV or JSON defect log and a one-page summary of the main patterns. These rows are made-up examples.</p>
-    <div class="scroll"><table>
-      <thead><tr><th>Frame</th><th>Object</th><th>Defect</th><th>Cause</th><th>Severity</th><th>Action</th><th>Note</th></tr></thead>
-      <tbody>
-        <tr><td>000142</td><td>Give way sign</td><td>Missed object</td><td>Glare saturation</td><td>Major</td><td>Add</td><td>Washed out; visible in previous frame</td></tr>
-        <tr><td>000289</td><td>Traffic cone</td><td>Missed object</td><td>Partial occlusion</td><td>Critical</td><td>Add</td><td>Cone missed behind lead vehicle wheel</td></tr>
-        <tr><td>000415</td><td>Speed sign</td><td>Loose box</td><td>None</td><td>Minor</td><td>Redraw</td><td>About 18% sky padding on top edge</td></tr>
-        <tr><td>000603</td><td>Lane boundary</td><td>Unannotatable</td><td>Spray reflection</td><td>Major</td><td>Exclude</td><td>Reflection resembles a lane boundary</td></tr>
-        <tr><td>000778</td><td>Pedestrian</td><td>Loose box</td><td>Partial occlusion</td><td>Major</td><td>Redraw</td><td>Box covers hidden part of body</td></tr>
-        <tr><td>000912</td><td>Bike lane marking</td><td>Wrong class</td><td>None</td><td>Critical</td><td>Relabel</td><td>Tagged as crosswalk_marking</td></tr>
-        <tr><td>001004</td><td>Cyclist</td><td>Missed object</td><td>None</td><td>Critical</td><td>Add</td><td>Cyclist at kerb has no label</td></tr>
-        <tr><td>001057</td><td>Car</td><td>Loose box</td><td>Sensor blur</td><td>Minor</td><td>Redraw</td><td>Right edge extends into background</td></tr>
-      </tbody>
-    </table></div>
-    <p><a href="samples/defect_log_sample.csv" download>Download the sample log</a></p>
-    <p><a href="label_audit_summary.pdf">Read a practice audit summary</a></p>
-  </section>
-  <section>
-    <h2>How it works</h2>
-    <ol>
-      <li><b>Access.</b> We agree classes, price, turnaround and confidentiality in writing, then you give me the most limited access your CVAT or Label Studio setup allows. I don’t download or keep your images.</li>
-      <li><b>Inspect.</b> For a pilot, I check up to 200 images and log up to 300 defects. If there are more, we agree what to do before I continue.</li>
-      <li><b>Log.</b> <code>images.csv</code> records conditions such as weather, glare or blur. <code>defects.csv</code> records each problem, its likely cause and the next action.</li>
-      <li><b>Deliver.</b> You get both files and a short summary.</li>
-      <li><b>Close.</b> You remove my access.</li>
-      <li><b>Optional fixes.</b> Need boxes corrected? I can quote that separately, with editing access.</li>
-    </ol>
-  </section>
-  <section>
-    <h2>Start with a small pilot</h2>
-    <p>A fixed-price check of 200 images for A$550, so you can judge the work before committing to a larger batch. Includes a defect log, a one-page summary and one round of questions. Crowded scenes are quoted separately.</p>
-  </section>
-  <section>
-    <h2>Who does the work</h2>
-    <p>I’m a Perth UX designer and frontend developer, currently studying surveying and spatial information.</p>
-  </section>
+<main>
+  <h1>I check image labels before you train on them.</h1>
+  <p class="intro">I’m Alexia, a UX designer and frontend developer in Perth, now studying surveying. If you have labelled road or robotics images, I’ll go through them, note what’s missing or wrong and suggest rules so it happens less.</p>
+
+  <figure>
+    <img src="stopsign_icy.png" alt="Iced road signs. The stop sign and trees have teal label boxes; two street name signs have orange boxes">
+    <figcaption>The stop sign was labelled despite the ice. The two street signs (orange) weren’t. Teal boxes are the dataset’s. Photo: <a href="https://www.flickr.com/photos/hopemoore/3023175200">“Signs of the Season” by Hope Moore</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Open Images. Cropped, boxes added.</figcaption>
+  </figure>
+
+  <h2>What I found on a practice run</h2>
+  <p>I checked 12 public Open Images photos and logged 23 problems in 7 of them. Most were people or signs with no box. Six were adults labelled “Girl”. This was practice, not client work, and the dataset doesn’t box everything, so don’t read it as an error rate.</p>
+  <p><a href="label_audit_summary.pdf">Read the one-page summary</a> or <a href="samples/defect_log_sample.csv" download>download a sample defect log</a> (made-up rows).</p>
+
+  <h2>Tools I’ve practised in</h2>
+  <p>In CVAT, I boxed cars, trucks, people, signs and traffic lights on road photos, then tightened loose boxes and tried the issue tool. In Label Studio, I set up my own labels, boxed a few of the same kinds of images and exported the results. Both were small practice runs, not client projects.</p>
+
+  <h2>A pilot costs A$550</h2>
+  <p>That covers up to 200 images and up to 300 logged problems. You get a list of what’s wrong and where, notes on conditions such as glare or blur, a short summary and one round of questions. Crowded scenes are quoted separately.</p>
+  <p>We agree the classes, timing and confidentiality in writing first. You give me limited access in CVAT or Label Studio, and remove it when I’m done. I don’t download or keep your images. Fixing the boxes is a separate quote.</p>
+  <p>If you need more, I can check batches of up to 2,000 images or write a short labelling guide for your edge cases.</p>
+
   <section id="contact">
-    <h2>Ask about a pilot</h2>
-    <p>Tell me your labelling tool, rough frame count and what the data is for.</p>
-    <p>Send me a message first, and we can move to email from there.</p>
-    <a class="btn" href="https://www.linkedin.com/in/alexia-milojevic-58a11618b/" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a>
-    <p>Or email <a href="mailto:bymilostudio@gmail.com">bymilostudio@gmail.com</a></p>
+    <h2>Got a batch you’re unsure about?</h2>
+    <p>Tell me what tool you use, roughly how many images there are and what they’re for. Email <a href="mailto:bymilostudio@gmail.com">bymilostudio@gmail.com</a> or <a href="https://www.linkedin.com/in/alexia-milojevic-58a11618b/" target="_blank" rel="noopener noreferrer">message me on LinkedIn</a>.</p>
   </section>
 </main>
-<footer class="wrap">Perth, Western Australia. Sample log rows are made up.</footer>
+<footer>Perth, Western Australia</footer>
 </body>
 </html>
