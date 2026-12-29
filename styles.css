@@ -1,4 +1,3 @@
-
 :root{--bg:#fff;--ink:#1c2326;--soft:#5a656a;--link:#0b5c8c;--mark:#ff8c00}
 @media (prefers-color-scheme:dark){:root{--bg:#171b1d;--ink:#e9ecec;--soft:#a3adb1;--link:#7cc3ee;color-scheme:dark}}
 *{box-sizing:border-box}
@@ -14,4 +13,4 @@ figure{margin:40px 0}
 img{display:block;width:100%;height:auto}
 figcaption{font-size:.85rem;color:var(--soft);border-left:4px solid var(--mark);padding-left:12px;margin-top:12px}
 footer{font-size:.85rem;color:var(--soft);padding-top:48px;padding-bottom:32px}
- 
+.btn{display:inline-block;background:var(--link);color:var(--bg);font-weight:700;text-decoration:none;padding:10px 18px}
